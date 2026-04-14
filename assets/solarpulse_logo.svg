@@ -1,0 +1,31 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="20" cy="20" r="18" fill="#1a2535" stroke="#2d3748" stroke-width="2"/>
+  
+  <!-- Sun Symbol -->
+  <circle cx="20" cy="12" r="3" fill="#FFA500" stroke="#FF8C00" stroke-width="1"/>
+  <path d="M20 6L20 8" stroke="#FFA500" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 16L20 18" stroke="#FFA500" stroke-width="2" stroke-linecap="round"/>
+  <path d="M14 12L12 12" stroke="#FFA500" stroke-width="2" stroke-linecap="round"/>
+  <path d="M26 12L28 12" stroke="#FFA500" stroke-width="2" stroke-linecap="round"/>
+  <path d="M15 7L13 9" stroke="#FFA500" stroke-width="2" stroke-linecap="round"/>
+  <path d="M25 7L27 9" stroke="#FFA500" stroke-width="2" stroke-linecap="round"/>
+  <path d="M15 17L13 15" stroke="#FFA500" stroke-width="2" stroke-linecap="round"/>
+  <path d="M25 17L27 15" stroke="#FFA500" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Solar Panel -->
+  <rect x="8" y="22" width="24" height="12" rx="1" fill="#1a8a3c" stroke="#0d5f2e" stroke-width="1"/>
+  
+  <!-- Panel Grid Lines -->
+  <line x1="14" y1="22" x2="14" y2="34" stroke="#2d9a4f" stroke-width="0.5"/>
+  <line x1="20" y1="22" x2="20" y2="34" stroke="#2d9a4f" stroke-width="0.5"/>
+  <line x1="26" y1="22" x2="26" y2="34" stroke="#2d9a4f" stroke-width="0.5"/>
+  <line x1="8" y1="26" x2="32" y2="26" stroke="#2d9a4f" stroke-width="0.5"/>
+  <line x1="8" y1="30" x2="32" y2="30" stroke="#2d9a4f" stroke-width="0.5"/>
+  
+  <!-- Energy Waves -->
+  <path d="M10 20 Q12 18, 14 20 T18 20 T22 20 T26 20 T30 20" 
+        stroke="#FFA500" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <path d="M10 21 Q12 19, 14 21 T18 21 T22 21 T26 21 T30 21" 
+        stroke="#FFA500" stroke-width="1" fill="none" opacity="0.5"/>
+</svg>

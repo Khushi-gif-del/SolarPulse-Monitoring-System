@@ -1,0 +1,10 @@
+site_id,date,maintenance_type,description,cost,technician
+SE-2026-001,2024-03-15,Installation,Initial system installation and commissioning,15000,SolarEdge Certified Installer
+SE-2026-001,2024-04-15,Inspection,Monthly performance inspection and cleaning,500,SolarEdge Service Technician
+SE-2026-001,2024-05-15,Cleaning,Panel cleaning and optimizer inspection,800,SolarEdge Cleaning Service
+SE-2026-002,2024-03-15,Installation,Initial system installation and commissioning,15000,SolarEdge Certified Installer
+SE-2026-002,2024-04-15,Inspection,Monthly performance inspection and cleaning,500,SolarEdge Service Technician
+SE-2026-002,2024-05-15,Cleaning,Panel cleaning and optimizer inspection,800,SolarEdge Cleaning Service
+SE-2026-003,2024-03-15,Installation,Initial system installation and commissioning,15000,SolarEdge Certified Installer
+SE-2026-003,2024-04-15,Inspection,Monthly performance inspection and cleaning,500,SolarEdge Service Technician
+SE-2026-003,2024-05-15,Cleaning,Panel cleaning and optimizer inspection,800,SolarEdge Cleaning Service

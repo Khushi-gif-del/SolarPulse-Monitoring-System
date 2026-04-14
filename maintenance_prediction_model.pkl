@@ -1,0 +1,22 @@
+import pickle
+from sklearn.ensemble import RandomForestClassifier
+import pandas as pd
+
+# Create a simple dummy model
+model = RandomForestClassifier(n_estimators=10, random_state=42)
+
+# Dummy training data
+X = pd.DataFrame({
+    "voltage": [380, 390, 400, 350, 320],
+    "current": [50, 60, 70, 40, 30],
+    "power_kw": [20, 25, 30, 15, 10]
+})
+y = ["Normal", "Normal", "Normal", "Warning", "Critical"]
+
+model.fit(X, y)
+
+# Save model
+with open("models/maintenance_prediction_model.pkl", "wb") as f:
+    pickle.dump(model, f)
+
+print("Maintenance model created successfully!")

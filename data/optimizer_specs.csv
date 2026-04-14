@@ -1,0 +1,4 @@
+optimizer_id,model,max_input_voltage,max_output_voltage,max_input_current,max_output_current,efficiency,temperature_range,warranty_years
+String 1.1,P509,60,40,15,12,99.5,-40 to 65,25
+String 1.2,P509,60,40,15,12,99.5,-40 to 65,25
+String 1.3,P509,60,40,15,12,99.5,-40 to 65,25

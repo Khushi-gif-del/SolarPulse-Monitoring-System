@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+plotly
+folium
+streamlit-folium
+pydeck
+pyproj
+shapely
+scikit-learn
+pickle-mixin
+openpyxl
+xlsxwriter

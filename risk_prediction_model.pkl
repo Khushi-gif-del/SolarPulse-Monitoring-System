@@ -1,0 +1,22 @@
+import pickle
+from sklearn.ensemble import RandomForestClassifier
+import pandas as pd
+
+# Create a simple dummy model
+model = RandomForestClassifier(n_estimators=10, random_state=42)
+
+# Dummy training data
+X = pd.DataFrame({
+    "actual_generation_kwh": [200, 250, 300, 150, 100],
+    "expected_generation_kwh": [250, 250, 250, 250, 250],
+    "performance_ratio": [0.8, 1.0, 1.2, 0.6, 0.4]
+})
+y = ["Low", "Low", "Low", "Medium", "High"]
+
+model.fit(X, y)
+
+# Save model
+with open("models/risk_prediction_model.pkl", "wb") as f:
+    pickle.dump(model, f)
+
+print("Risk model created successfully!")

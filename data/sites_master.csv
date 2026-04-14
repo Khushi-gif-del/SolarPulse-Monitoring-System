@@ -1,0 +1,16 @@
+site_id,site_name,capacity_kw,location,latitude,longitude,azimuth,tilt,installed_date,activation_status,account,equipments
+SE-2026-001,SolarEdge Corporate HQ,150.0,"Petah Tikva, Israel",32.0853,34.8516,180,30,2024-03-15,Active,Primary,SolarEdge Inverter + Optimizers
+SE-2026-002,SolarEdge Manufacturing Plant,250.0,"Austin, TX, USA",30.2672,-97.7431,175,25,2024-06-20,Active,Primary,SolarEdge Inverter + Optimizers
+SE-2026-003,SolarEdge R&D Center,85.5,"Berlin, Germany",52.52,13.405,185,35,2024-09-10,Active,Primary,SolarEdge Inverter + Optimizers
+ABC123,Stories Fashion Pvt. Ltd.,135.0,Bidadi,12.9716,77.5946,180,15,2026-03-24,Active,Primary,Inverter + Optimizers
+SE-2026-008,Jain Mission Hospital,150.0,Chikkaballapura,13.4062776,77.7251282,155,10,2026-04-13,Inactive,Primary,Inverter + Optimizers
+SE-2026-009,Tech Park Bangalore,200.0,Bangalore,12.9716,77.5946,165,20,2024-07-15,Active,Primary,SolarEdge Inverter + Optimizers
+SE-2026-010,Green Valley School,75.0,Mysore,12.2958,76.6394,170,25,2024-08-20,Active,Primary,SolarEdge Inverter + Optimizers
+SE-2026-011,Industrial Hub Chennai,300.0,Chennai,13.0827,80.2707,160,15,2024-05-10,Active,Primary,SolarEdge Inverter + Optimizers
+SE-2026-012,Residential Complex Pune,120.0,Pune,18.5204,73.8567,175,30,2024-09-05,Active,Primary,SolarEdge Inverter + Optimizers
+SE-2026-013,Data Center Hyderabad,400.0,Hyderabad,17.3850,78.4867,150,10,2024-04-25,Active,Primary,SolarEdge Inverter + Optimizers
+SE-2026-014,Shopping Mall Delhi,180.0,Delhi,28.6139,77.2090,180,20,2024-06-30,Active,Primary,SolarEdge Inverter + Optimizers
+SE-2026-015,Agricultural Farm Coimbatore,95.0,Coimbatore,11.0168,76.9558,165,35,2024-08-15,Active,Primary,SolarEdge Inverter + Optimizers
+SE-2026-016,IT Campus Kolkata,220.0,Kolkata,22.5726,88.3639,155,25,2024-07-20,Active,Primary,SolarEdge Inverter + Optimizers
+SE-2026-017,Manufacturing Unit Ahmedabad,280.0,Ahmedabad,23.0225,72.5714,145,15,2024-05-05,Active,Primary,SolarEdge Inverter + Optimizers
+SE-2026-018,Research Facility Jaipur,110.0,Jaipur,26.9124,75.7873,170,20,2024-09-25,Active,Primary,SolarEdge Inverter + Optimizers
